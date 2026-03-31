@@ -1,0 +1,39 @@
+*{
+    margin:20px 12px;//REMOVE O ESPAÇO EXTERNO
+    padding:0;//REMOVE O ESPAÇO INTERNO
+    box-sizing:border-box; //LARGURA E ALTURA DO ELEMENTO, EVITANDO QUE ESTOURE
+}
+/*
+margin:10px; todos lados
+margin:10px 12px; X, Y
+margin:10px 12px 14px 16px;(cima direita baixo esquerda)
+*/
+
+body{
+/*background-image:linear-gradient(to right,aqua,purple);*/
+background:transparent;
+}
+#txt1{
+    color:red;
+    font-size:30px;
+    font-family:"Arial"
+}
+#txt2{
+    color:blue;
+    font-size:25px;
+    font-family:"poppins"
+}
+#txt3{
+    color:green;
+    font-size:20px;
+    font-family:"times-new-roman"
+}
+.txt{
+    color:purple;
+    font-size:15px;
+    font-style:italic;
+    text-decoration:underline;
+    text-decoration-color:red;
+    text-decoration-style:dotted;
+    text-transform:uppercase;
+}
